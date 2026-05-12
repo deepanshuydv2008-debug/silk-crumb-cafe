@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-espresso: #2c1b12; /* Your deep coffee brown */
+  --color-latte: #f5f5dc; /* Your warm cream white */
+  --color-gold: #c7934e; /* For accents */
+}
